@@ -1,3 +1,3 @@
 ## Iteraciones
-- [Inception](https://github.com/tu_usuario/VinilosApp_Mobile/wiki/Inception)
+- [Inception](https://github.co/miguelenruiz1/appmovil-miso/wiki/Inception)
 
