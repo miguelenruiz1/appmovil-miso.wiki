@@ -9,3 +9,12 @@
 - Implementar pantalla de login. (3 puntos)
 - Validar credenciales de usuario. (2 puntos)
 - Conectar con el backend para autenticación. (3 puntos)
+
+## Historia de Usuario HU03 - Consultar el listado de artistas
+- Agregar acción a la barra de Menú para dirigir al Listado de Artistas. (3 puntos)
+- Agregar Nombre e Imagen del Artista en el Listado. (2 puntos)
+
+## Historia de Usuario HU04 - Consultar la información detallada de un artista
+- Agregar acción al seleccionar la imagen o nombre del artista para redirigir al detalle del Artista (3 puntos)
+- Mostrar datos del Artista (Nombre, Origen, Año de Formación, Genero, Miembros) (2 puntos)
+- Agregar acción para volver al Listado de Artistas. (3 puntos)
