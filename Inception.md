@@ -1,4 +1,5 @@
-#Contrato de trabajo
+# Contrato de trabajo
+
 [Contrato equipo 19.docx](https://github.com/user-attachments/files/17356769/Contrato.equipo.19.docx)
 
 # Backlog de Producto
@@ -23,5 +24,6 @@
 - Agregar acción para volver al Listado de Artistas. (3 puntos)
 
 
-# Actac reunion 1 
+# Acta reunion 1 
+
 [Acta reunion semana 1.docx](https://github.com/user-attachments/files/17356770/Acta.reunion.semana.1.docx)
