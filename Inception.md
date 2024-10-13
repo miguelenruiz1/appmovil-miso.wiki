@@ -10,7 +10,7 @@
 - Validar credenciales de usuario. (2 puntos)
 - Conectar con el backend para autenticación. (3 puntos)
 
-## Historia de usuario detallada
+## Historia de usuario detallada 3
 
 | Identificador           | HU003                   | 
 |-------------------------|--------------------------------| 
@@ -23,3 +23,15 @@
 |                         | * Se debe poder navegar hacia los otros menús desde la vista de listado de artistas. |
 | Mockups                 |  |
 | Autor                   | Eduardo Benito Castro
+
+## Historia de usuario detallada 4
+
+| Identificador           | HU004                   | 
+|-------------------------|--------------------------------| 
+| Nombre                  | Consultar la información detallada de un artista                  | 
+| Descripción             | Como usuario visitante, cuando estoy navegando por la aplicación quiero ver el detalle de un artista para ampliar la información sobre él | 
+| Criterios de aceptación | * Cada artista tiene información detallada del mismo. |
+|                         | * Cada artista tiene un botón para volver a la lista de artistas. |
+|                         | * Desde esta vista se puede navegar a otras vistas de la aplicación |
+| Mockups                 |  |
+| Autor                   |Eduardo Benito Castro                | 
