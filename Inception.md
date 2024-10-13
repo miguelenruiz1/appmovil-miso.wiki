@@ -1,3 +1,6 @@
+#Contrato de trabajo
+[Contrato equipo 19.docx](https://github.com/user-attachments/files/17356769/Contrato.equipo.19.docx)
+
 # Backlog de Producto
 
 ## Historia de Usuario HU01 - Registro de Usuario
@@ -18,3 +21,7 @@
 - Agregar acción al seleccionar la imagen o nombre del artista para redirigir al detalle del Artista (3 puntos)
 - Mostrar datos del Artista (Nombre, Origen, Año de Formación, Genero, Miembros) (2 puntos)
 - Agregar acción para volver al Listado de Artistas. (3 puntos)
+
+
+# Actac reunion 1 
+[Acta reunion semana 1.docx](https://github.com/user-attachments/files/17356770/Acta.reunion.semana.1.docx)
