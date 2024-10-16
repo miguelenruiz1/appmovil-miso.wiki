@@ -17,6 +17,9 @@
 ## Historia de Usuario HU03 - Consultar el listado de artistas
 - Agregar acción a la barra de Menú para dirigir al Listado de Artistas. (3 puntos)
 - Agregar Nombre e Imagen del Artista en el Listado. (2 puntos)
+- Mock up 
+![image](https://github.com/user-attachments/assets/ed0f4316-aabb-4e0b-9fcd-9d891c1ef3cb)
+
 
 ## Historia de Usuario HU04 - Consultar la información detallada de un artista
 - Agregar acción al seleccionar la imagen o nombre del artista para redirigir al detalle del Artista (3 puntos)
