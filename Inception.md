@@ -25,6 +25,9 @@
 - Agregar acción al seleccionar la imagen o nombre del artista para redirigir al detalle del Artista (3 puntos)
 - Mostrar datos del Artista (Nombre, Origen, Año de Formación, Genero, Miembros) (2 puntos)
 - Agregar acción para volver al Listado de Artistas. (3 puntos)
+- Mock up 
+![image](https://github.com/user-attachments/assets/01200ef4-9554-41dd-970f-f676cdee39fb)
+
 
 
 # Acta reunion 1 
