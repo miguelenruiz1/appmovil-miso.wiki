@@ -3,6 +3,9 @@
 [Contrato equipo 19.docx](https://github.com/user-attachments/files/17356769/Contrato.equipo.19.docx)
 
 # Backlog de Producto
+Enlace al tablero
+
+https://github.com/users/miguelenruiz1/projects/2
 
 ## Historias de usuario
 
@@ -23,3 +26,7 @@
 # Acta reunion 1 
 
 [Acta reunion semana 1.docx](https://github.com/user-attachments/files/17356770/Acta.reunion.semana.1.docx)
+
+# Acta reunion 2
+[Acta reunion semana 2.docx](https://github.com/user-attachments/files/17452614/Acta.reunion.semana.2.docx)
+
