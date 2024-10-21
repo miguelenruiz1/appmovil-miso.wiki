@@ -7,7 +7,7 @@
 ## Historias de usuario
 
 | Id   | Nombre                         | Resumen | Puntaje | 
-|------|--------------------------------|---------|---------|---------|----------------|
+|------|--------------------------------|---------|---------|
 | [HU01](HU01) | Consultar catálogo de álbumes  |  |  |  
 | [HU02](HU02) | Consultar la información detallada de un álbum |  |  |
 | [HU03](HU03) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan |  | 
