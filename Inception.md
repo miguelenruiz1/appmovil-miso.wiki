@@ -30,3 +30,6 @@ https://github.com/users/miguelenruiz1/projects/2
 # Acta reunion 2
 [Acta reunion semana 2.docx](https://github.com/user-attachments/files/17452614/Acta.reunion.semana.2.docx)
 
+## Prototipo navegable
+
+https://www.figma.com/design/hgNFMgKozBA8fhNdb2e2jK/Prototipo-Vinilos?node-id=0-1&t=vjUi68pNHbBa4MYi-1
