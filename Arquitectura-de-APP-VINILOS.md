@@ -1,4 +1,4 @@
-## Arquitectura basada en las Historias de usuario  , HU03 , HU05
+## Arquitectura basada en las Historias de usuario 
 
 - [HU01](https://github.com/users/miguelenruiz1/projects/2/views/1?pane=issue&itemId=83701989&issue=miguelenruiz1%7Cappmovil-miso%7C4)
 - [HU03](https://github.com/users/miguelenruiz1/projects/2/views/1?pane=issue&itemId=83214673&issue=miguelenruiz1%7Cappmovil-miso%7C1)
