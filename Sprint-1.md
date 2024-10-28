@@ -1,3 +1,6 @@
+## Reuniones
+[Acta reunión semana 3](https://github.com/user-attachments/files/17537135/Acta.reunion.semana.3.docx)
+
 ## Iteraciones
 - [Arquitectura del sprint 1](https://github.com/miguelenruiz1/appmovil-miso/wiki/Arquitectura-de-APP-VINILOS)
 
