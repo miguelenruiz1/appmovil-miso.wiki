@@ -23,12 +23,17 @@ https://github.com/users/miguelenruiz1/projects/2
 
 
 
-# Acta reunion 1 
+# Acta reunión 1 
 
-[Acta reunion semana 1.docx](https://github.com/user-attachments/files/17356770/Acta.reunion.semana.1.docx)
+[Acta reunión semana 1](https://github.com/user-attachments/files/17356770/Acta.reunion.semana.1.docx)
 
-# Acta reunion 2
-[Acta reunion semana 2.docx](https://github.com/user-attachments/files/17452614/Acta.reunion.semana.2.docx)
+# Acta reunión 2
+[Acta reunión semana 2](https://github.com/user-attachments/files/17452614/Acta.reunion.semana.2.docx)
+
+# Acta reunión 3
+[Acta reunión semana 3](https://github.com/user-attachments/files/17537135/Acta.reunion.semana.3.docx)
+
+
 
 ## Prototipo navegable
 
