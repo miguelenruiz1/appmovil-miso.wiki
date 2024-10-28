@@ -20,18 +20,25 @@ https://github.com/users/miguelenruiz1/projects/2
 | [HU07](HU07) | Crear un álbum | Como coleccionista quiero agregar ún album al listado | 5 | 
 | [HU08](HU008) | Comentar un album | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. | 8 | 
 
+# Reuniones
 
-
-
-# Acta reunión 1 
+## Acta reunión 1 
 
 [Acta reunión semana 1](https://github.com/user-attachments/files/17356770/Acta.reunion.semana.1.docx)
 
-# Acta reunión 2
+## Acta reunión 2
 [Acta reunión semana 2](https://github.com/user-attachments/files/17452614/Acta.reunion.semana.2.docx)
 
 
 
-## Prototipo navegable
+# Prototipo navegable
 
 https://www.figma.com/design/hgNFMgKozBA8fhNdb2e2jK/Prototipo-Vinilos?node-id=0-1&t=vjUi68pNHbBa4MYi-1
+
+# Retrospectiva
+[Documento](https://github.com/user-attachments/files/17537168/Retrospectiva.-.Inception.pdf)
+
+[Reunión](https://github.com/user-attachments/assets/a2fcdb3d-9527-4a40-b832-aafd71ac4d77)
+
+
+
