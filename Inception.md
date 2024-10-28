@@ -30,9 +30,6 @@ https://github.com/users/miguelenruiz1/projects/2
 # Acta reunión 2
 [Acta reunión semana 2](https://github.com/user-attachments/files/17452614/Acta.reunion.semana.2.docx)
 
-# Acta reunión 3
-[Acta reunión semana 3](https://github.com/user-attachments/files/17537135/Acta.reunion.semana.3.docx)
-
 
 
 ## Prototipo navegable
