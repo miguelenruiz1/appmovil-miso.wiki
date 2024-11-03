@@ -8,3 +8,7 @@
 
 [Estrategia de Pruebas updated.pdf](https://github.com/user-attachments/files/17611437/Estrategia.de.Pruebas.updated.pdf)
 
+## Acta reunion semana 4
+[Acta reunion semana 4.docx](https://github.com/user-attachments/files/17611448/Acta.reunion.semana.4.docx)
+
+
