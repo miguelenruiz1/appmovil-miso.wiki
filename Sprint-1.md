@@ -6,6 +6,5 @@
 
 ## Estrategia de pruebas
 
-[Estrategia](https://uniandes-my.sharepoint.com/:b:/r/personal/e_benito_uniandes_edu_co/Documents/Estrategia%20de%20Pruebas.pdf?csf=1&web=1&e=mNAtTc)
-
+[Estrategia de Pruebas updated.pdf](https://github.com/user-attachments/files/17611437/Estrategia.de.Pruebas.updated.pdf)
 
