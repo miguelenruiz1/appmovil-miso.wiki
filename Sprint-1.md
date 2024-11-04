@@ -2,8 +2,11 @@
 - [Acta reunión semana 3](https://github.com/user-attachments/files/17537135/Acta.reunion.semana.3.docx)
 - [Acta reunión semana 4](https://github.com/user-attachments/files/17611448/Acta.reunion.semana.4.docx)
 
-## Iteraciones
+## Arquitectura
 - [Arquitectura del sprint 1](https://github.com/miguelenruiz1/appmovil-miso/wiki/Arquitectura-de-APP-VINILOS)
+
+## Release
+- [Entrega - Sprint 1](https://github.com/miguelenruiz1/appmovil-miso/releases/tag/sprint-1)
 
 ## Estrategia de pruebas
 
