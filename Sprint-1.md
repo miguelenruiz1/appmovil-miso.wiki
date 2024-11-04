@@ -5,7 +5,7 @@
 ## Arquitectura
 - [Arquitectura del sprint 1](https://github.com/miguelenruiz1/appmovil-miso/wiki/Arquitectura-de-APP-VINILOS)
 
-## Release
+## Release (APK incluído)
 - [Entrega - Sprint 1](https://github.com/miguelenruiz1/appmovil-miso/releases/tag/sprint-1)
 
 ## Estrategia de pruebas
