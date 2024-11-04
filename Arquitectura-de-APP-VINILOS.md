@@ -23,5 +23,5 @@
 
 
 ## Diagrama de paquetes 
-![appmoviles-diagrama de paquetes drawio](https://github.com/user-attachments/assets/0df5e1ba-3c26-49dc-955c-bce34094400e)
+![appmoviles-diagrama de paquetes drawio (1)](https://github.com/user-attachments/assets/ce193d80-55ec-490d-bf6e-c0481120d2fe)
 
