@@ -18,7 +18,7 @@ https://github.com/user-attachments/assets/71cee32d-e42e-47e5-9518-0467cd981ba1
 
 ## Resultados de pruebas
 
-- [Resultados de pruebas automatizadas](https://github.com/miguelenruiz1/appmovil-miso/wiki/Sprint-1/resultados-pruebas)
+- [Resultados de pruebas automatizadas](https://github.com/miguelenruiz1/appmovil-miso/wiki/Resultados-de-pruebas-%E2%80%90-Sprint-1)
 
 
 
