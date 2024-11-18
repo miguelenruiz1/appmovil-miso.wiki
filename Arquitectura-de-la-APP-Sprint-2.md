@@ -6,5 +6,14 @@
 - [HU06](https://github.com/users/miguelenruiz1/projects/2/views/1?pane=issue&itemId=83701991&issue=miguelenruiz1%7Cappmovil-miso%7C5)
 
 
-
+## Diagrama de clases 
 ![appmoviles-Diagrama de clases drawio (1)](https://github.com/user-attachments/assets/0afa6c7b-8d80-4001-a2c2-2907563b058e)
+
+
+
+## Diagrama de contexto 
+
+![appmoviles-Diagrama de contexto drawio](https://github.com/user-attachments/assets/10dac06b-6e2b-4152-bcdd-0f1519b2849c)
+
+
+## Diagrama de componentes
