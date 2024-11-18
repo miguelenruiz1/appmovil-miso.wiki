@@ -6,7 +6,7 @@
 
 ## Retrospectiva
 
-[Restrospectiva] (https://lucid.app/lucidchart/5c2a9bd7-e469-4ac3-9def-4e20742f847d/edit?viewport_loc=-2769%2C-1762%2C5287%2C3094%2C0_0&invitationId=inv_9c82a8d1-37d3-424b-b94a-cf78eecd5c37)
+[Restrospectiva](https://lucid.app/lucidchart/5c2a9bd7-e469-4ac3-9def-4e20742f847d/edit?viewport_loc=-2769%2C-1762%2C5287%2C3094%2C0_0&invitationId=inv_9c82a8d1-37d3-424b-b94a-cf78eecd5c37)
 
 ## [Arquitectura sprint 2](https://github.com/miguelenruiz1/appmovil-miso/wiki/Arquitectura-de-la-APP-Sprint-2)
 
