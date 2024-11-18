@@ -18,4 +18,5 @@
 
 https://github.com/user-attachments/assets/296fc906-bb20-4dcd-875c-95eba7a018e7
 
+## Grafico de estimacion iteracion 1
 
