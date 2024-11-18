@@ -18,6 +18,7 @@
 
 ## Diagrama de componentes
 
+![appmoviles-Diagrama de componentes drawio (2)](https://github.com/user-attachments/assets/9c2cc4d0-8d1b-4395-b21f-59291e1bddf8)
 
 
 
