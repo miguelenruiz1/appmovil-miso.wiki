@@ -18,5 +18,10 @@
 
 https://github.com/user-attachments/assets/296fc906-bb20-4dcd-875c-95eba7a018e7
 
-## Grafico de estimacion iteracion 1
+## Grafico de estimación iteración 1
 
+![image](https://github.com/user-attachments/assets/5abd0479-1a02-421d-bc7e-73d2c4f93065)
+
+## Reflexión estimación iteración 1 
+
+La estimación para el primer sprint fue adecuada, ya que las tres historias que se esperaban completar se lograron alcanzar en su totalidad. Debido a un error en el uso de la herramienta se veía reflejada la intención de realizar 8 historias de usuario, pero en realidad solo se planeaba ejecutar las tres historias que efectivamente se hicieron.
