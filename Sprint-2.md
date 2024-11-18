@@ -25,3 +25,6 @@ https://github.com/user-attachments/assets/296fc906-bb20-4dcd-875c-95eba7a018e7
 ## Reflexión estimación iteración 1 
 
 La estimación para el primer sprint fue adecuada, ya que las tres historias que se esperaban completar se lograron alcanzar en su totalidad. Debido a un error en el uso de la herramienta se veía reflejada la intención de realizar 8 historias de usuario, pero en realidad solo se planeaba ejecutar las tres historias que efectivamente se hicieron.
+
+## Micro optimización del código
+[Link a documento de micro optimizacion](https://docs.google.com/document/d/1oEizwAaI6LY7etLHmLJLUFt4Fj03gc2xv1KQ9kZXH-U/edit?usp=sharing)
