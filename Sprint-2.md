@@ -1,6 +1,6 @@
 ## Sprint 2
 
-## [Arquitectura sprint 2] (https://github.com/miguelenruiz1/appmovil-miso/wiki/Arquitectura-de-la-APP-Sprint-2)
+## [Arquitectura sprint 2](https://github.com/miguelenruiz1/appmovil-miso/wiki/Arquitectura-de-la-APP-Sprint-2)
 
 ## Estrategia de pruebas
 
