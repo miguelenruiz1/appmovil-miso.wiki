@@ -15,3 +15,7 @@
 [Estrategia.de.Pruebas.updated.pdf](https://github.com/user-attachments/files/17793363/Estrategia.de.Pruebas.updated.pdf)
 
 ## Pruebas manuales
+
+https://github.com/user-attachments/assets/296fc906-bb20-4dcd-875c-95eba7a018e7
+
+
