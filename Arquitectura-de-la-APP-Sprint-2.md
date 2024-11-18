@@ -1,1 +1,10 @@
+## Arquitectura basada en las Historias de usuario 
+
+
+- [HU02](https://github.com/users/miguelenruiz1/projects/2/views/1?pane=issue&itemId=83702085&issue=miguelenruiz1%7Cappmovil-miso%7C6)
+- [HU04](https://github.com/users/miguelenruiz1/projects/2/views/1?pane=issue&itemId=83214744&issue=miguelenruiz1%7Cappmovil-miso%7C2)
+- [HU06](https://github.com/users/miguelenruiz1/projects/2/views/1?pane=issue&itemId=83701991&issue=miguelenruiz1%7Cappmovil-miso%7C5)
+
+
+
 ![appmoviles-Diagrama de clases drawio (1)](https://github.com/user-attachments/assets/0afa6c7b-8d80-4001-a2c2-2907563b058e)
