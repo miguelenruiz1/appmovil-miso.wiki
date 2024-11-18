@@ -17,3 +17,9 @@
 
 
 ## Diagrama de componentes
+
+
+
+
+## Diagrama de paquetes 
+![appmoviles-diagrama de paquetes drawio (1)](https://github.com/user-attachments/assets/ce193d80-55ec-490d-bf6e-c0481120d2fe)
