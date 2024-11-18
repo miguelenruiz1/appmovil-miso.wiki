@@ -2,6 +2,7 @@
 
 ## Reuniones
 [Acta reunion semana 5.docx](https://github.com/user-attachments/files/17794153/Acta.reunion.semana.5.docx)
+
 [Acta reunion semana 6.docx](https://github.com/user-attachments/files/17793382/Acta.reunion.semana.6.docx)
 
 ## Retrospectiva
