@@ -29,7 +29,8 @@ https://youtu.be/iScsPYR_B_s
 ### Automatizadas
 
 
-https://github.com/user-attachments/assets/646fc538-6789-42b2-8d57-915926f34d37
+https://github.com/user-attachments/assets/20fc9c6e-5f95-403d-bcaa-937b1f3d01e9
+
 
 
 ## Grafico de estimación iteración 1
