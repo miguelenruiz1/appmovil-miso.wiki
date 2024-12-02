@@ -13,7 +13,7 @@
 ## Release (APK incluído)
 - [Entrega - Sprint 3](https://github.com/miguelenruiz1/appmovil-miso/releases/tag/sprint-3)
 
-## [Arquitectura sprint 3](https://github.com/miguelenruiz1/appmovil-miso/wiki/Arquitectura-de-la-APP-Sprint-2)
+## [Arquitectura sprint 3](https://github.com/miguelenruiz1/appmovil-miso/wiki/Arquitectura-de-la-APP-Sprint-3)
 
 ## Estrategia de pruebas
 
