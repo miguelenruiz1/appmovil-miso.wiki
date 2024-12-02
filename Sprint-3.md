@@ -5,9 +5,10 @@
 
 [Acta reunion semana 8](https://github.com/user-attachments/files/17972062/Acta.reunion.semana.8.pdf)
 
-## Retrospectiva
+## Retrospectiva - Sprint 2
 
-[Restrospectiva](https://lucid.app/lucidchart/5c2a9bd7-e469-4ac3-9def-4e20742f847d/edit?viewport_loc=-2769%2C-1762%2C5287%2C3094%2C0_0&invitationId=inv_9c82a8d1-37d3-424b-b94a-cf78eecd5c37)
+![Retrospectiva](https://github.com/user-attachments/assets/13930f82-f347-4103-8de2-663e860616da)
+
 
 ## Release (APK incluído)
 - [Entrega - Sprint 3](https://github.com/miguelenruiz1/appmovil-miso/releases/tag/sprint-3)
