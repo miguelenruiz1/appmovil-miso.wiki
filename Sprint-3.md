@@ -24,6 +24,8 @@
 ### Manuales
 
 
+https://github.com/user-attachments/assets/2bd79c10-d8cd-431f-b5bc-8a9dd893a1e4
+
 
 
 ### Automatizadas
