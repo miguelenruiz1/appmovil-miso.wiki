@@ -7,8 +7,8 @@
 - [HU02](https://github.com/users/miguelenruiz1/projects/2/views/1?pane=issue&itemId=83702085&issue=miguelenruiz1%7Cappmovil-miso%7C6)
 - [HU04](https://github.com/users/miguelenruiz1/projects/2/views/1?pane=issue&itemId=83214744&issue=miguelenruiz1%7Cappmovil-miso%7C2)
 - [HU06](https://github.com/users/miguelenruiz1/projects/2/views/1?pane=issue&itemId=83701991&issue=miguelenruiz1%7Cappmovil-miso%7C5)
-- [HU04](https://github.com/users/miguelenruiz1/projects/2/views/1?pane=issue&itemId=83214744&issue=miguelenruiz1%7Cappmovil-miso%7C2)
-- [HU06](https://github.com/users/miguelenruiz1/projects/2/views/1?pane=issue&itemId=83701991&issue=miguelenruiz1%7Cappmovil-miso%7C5)
+- [HU07](https://github.com/users/miguelenruiz1/projects/2/views/1?pane=issue&itemId=84088254&issue=miguelenruiz1%7Cappmovil-miso%7C7)
+- [HU09](https://github.com/users/miguelenruiz1/projects/2/views/1?pane=issue&itemId=84088481&issue=miguelenruiz1%7Cappmovil-miso%7C8)
 
 
 ## Diagrama de clases 
