@@ -35,13 +35,13 @@ https://github.com/user-attachments/assets/20fc9c6e-5f95-403d-bcaa-937b1f3d01e9
 
 
 
-## Grafico de estimación iteración 1
+## Grafico de estimación iteración 2
 
 ![image](https://github.com/user-attachments/assets/5abd0479-1a02-421d-bc7e-73d2c4f93065)
 
-## Reflexión estimación iteración 1 
+## Reflexión estimación iteración 2
 
-La estimación para el primer sprint fue adecuada, ya que las tres historias que se esperaban completar se lograron alcanzar en su totalidad. Debido a un error en el uso de la herramienta se veía reflejada la intención de realizar 8 historias de usuario, pero en realidad solo se planeaba ejecutar las tres historias que efectivamente se hicieron.
+La estimación para el segundo sprint fue adecuada, ya que se lograron completar 5 historias y se lograron alcanzar en su totalidad. Debido a un error en el uso de la herramienta se veía reflejada la intención de realizar 8 historias de usuario, pero en realidad solo se planeaba ejecutar 5 historias que efectivamente se hicieron. Inicialmente se planeó completar 6 historias, pero por cuestiones de tiempo no se logró completar 6 que era un objetivo adicional.
 
 ## Micro optimización del código
 [Link a documento de micro optimizacion](https://docs.google.com/document/d/1Ofc2JqBfP0nr1f0QfeNir5HFj-hBHiQj_L5hFCplBFE/edit?usp=sharing)
