@@ -1,9 +1,9 @@
 ## Sprint 3
 
 ## Reuniones
-[Acta reunion semana 5.docx](https://github.com/user-attachments/files/17794153/Acta.reunion.semana.5.docx)
+[Acta reunion semana 7](https://github.com/user-attachments/files/17972060/Acta.reunion.semana.7.pdf)
 
-[Acta reunion semana 6.docx](https://github.com/user-attachments/files/17793382/Acta.reunion.semana.6.docx)
+[Acta reunion semana 8](https://github.com/user-attachments/files/17972062/Acta.reunion.semana.8.pdf)
 
 ## Retrospectiva
 
