@@ -23,7 +23,7 @@
 
 ### Manuales
 
-https://youtu.be/iScsPYR_B_s
+
 
 
 ### Automatizadas
@@ -43,3 +43,7 @@ La estimación para el primer sprint fue adecuada, ya que las tres historias que
 
 ## Micro optimización del código
 [Link a documento de micro optimizacion](https://docs.google.com/document/d/1Ofc2JqBfP0nr1f0QfeNir5HFj-hBHiQj_L5hFCplBFE/edit?usp=sharing)
+
+## Análisis de accesibilidad con Accessibility Scanner
+
+[Resultados](https://github.com/miguelenruiz1/appmovil-miso/wiki/Accesibility-scanner-sprint-3)
