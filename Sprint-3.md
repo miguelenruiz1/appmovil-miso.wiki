@@ -19,9 +19,18 @@
 
 [Estrategia.de.Pruebas.updated.pdf](https://github.com/user-attachments/files/17793363/Estrategia.de.Pruebas.updated.pdf)
 
-## Pruebas manuales
+## Pruebas
 
-https://github.com/user-attachments/assets/296fc906-bb20-4dcd-875c-95eba7a018e7
+### Manuales
+
+https://youtu.be/iScsPYR_B_s
+
+
+### Automatizadas
+
+
+https://github.com/user-attachments/assets/646fc538-6789-42b2-8d57-915926f34d37
+
 
 ## Grafico de estimación iteración 1
 
